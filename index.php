@@ -5,10 +5,13 @@ $VENDA = [
     "preco" => 299.90,
     "qtd" => 2,
     "Desconto" => 20.00
+    "frete" => 10.00,
+    
 ];
 //--- 2. PROCESAMIENTO ---
 $totalbruto = $VENDA["preco"] * $VENDA["qtd"];
 $totalpagar = $totalbruto - $VENDA["Desconto"];
+$totalpagar = $totalbruto + $VENDA["frete"];
 
 // --- 3. FORMATAÇAO ---
 $totalformatado = number_format($totalpagar, 2, ',', '.');
